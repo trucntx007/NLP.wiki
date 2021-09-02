@@ -67,12 +67,16 @@ print(text)
 tokens = [t for t in text.split()]
 print(tokens)
 `
+![](https://user-images.githubusercontent.com/81135937/131927213-edf004f5-fb2b-4dfa-99d1-2c7aa878a185.png)
+
 
 ### Count word frequency & create distribution of top 10
 `
 freq = nltk.FreqDist(tokens)
 freq.plot(10, cumulative=False)
 `
+https://user-images.githubusercontent.com/81135937/131927311-bcb41729-6220-4351-8d27-9afdff115497.png
+
 
 ### Removing stop words
 `
@@ -88,7 +92,7 @@ for token in tokens:
 freq = nltk.FreqDist(clean_tokens)
 freq.plot(10, cumulative=False)
 `
-
+![](https://user-images.githubusercontent.com/81135937/131927429-58e2695d-d843-4ba3-8f6a-b483d4378905.png)
 ### get list of top 10 tokens
 `
 values = list(freq.items())
@@ -110,3 +114,4 @@ y = [tup[1] for tup in values]
 `plt.bar(x, y, tick_label=labels)
 plt.xticks(rotation=45)
 `
+![](https://user-images.githubusercontent.com/81135937/131927500-4984873d-9012-4c01-b1a8-6e486b76412a.png)
